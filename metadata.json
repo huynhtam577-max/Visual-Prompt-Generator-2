@@ -1,0 +1,5 @@
+{
+  "name": "Script to Prompt Wizard",
+  "description": "An interactive wizard that converts script content and visual templates into formatted image prompts using Gemini AI.",
+  "requestFramePermissions": []
+}
